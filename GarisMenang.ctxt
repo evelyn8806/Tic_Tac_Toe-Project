@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=GarisMenang
+comment0.text=\n\ Kelas\ GarisMenang\ menampilkan\ garis\ tebal\ di\ atas\ 3\ simbol\ yang\ menang.\n\ Objek\ ini\ dibuat\ oleh\ kelas\ Papan\ setelah\ terdeteksi\ kemenangan.\n
+comment1.params=tipe
+comment1.target=GarisMenang(int)
+comment1.text=\n\ Konstruktor\ untuk\ GarisMenang.\n\ @param\ tipe\ Tipe\ kemenangan\ (1\=Horizontal,\ 2\=Vertikal,\ 3\=Diagonal\ Utama,\ 4\=Diagonal\ Sekunder)\n
+comment2.params=
+comment2.target=void\ act()
+numComments=3

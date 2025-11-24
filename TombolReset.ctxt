@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=TombolReset
+comment0.text=\n\ Kelas\ TombolReset\ memungkinkan\ pengguna\ untuk\ memulai\ ulang\ permainan.\n
+comment1.params=papan
+comment1.target=TombolReset(Papan)
+comment1.text=\n\ Konstruktor\ untuk\ TombolReset.\n\ @param\ papan\ Referensi\ ke\ World\ (Papan)\ induk\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\n\ Metode\ Act\ dipanggil\ berulang\ kali.\ Digunakan\ untuk\ mengecek\ klik.\n
+numComments=3

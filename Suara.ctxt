@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Suara
+comment0.text=\n\ Kelas\ utilitas\ statis\ untuk\ memutar\ efek\ suara.\n\ File\ suara\ 'click.wav'\ dan\ 'win.wav'\ harus\ ada\ di\ folder\ 'sounds'\ proyek\ Greenfoot.\n
+comment1.params=
+comment1.target=void\ playKlik()
+comment1.text=\n\ Memutar\ suara\ saat\ pemain\ melakukan\ klik.\n
+comment2.params=
+comment2.target=void\ playMenang()
+comment2.text=\n\ Memutar\ suara\ saat\ permainan\ berakhir\ dengan\ kemenangan.\n
+comment3.params=
+comment3.target=void\ act()
+numComments=4

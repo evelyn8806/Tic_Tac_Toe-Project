@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=TeksStatus
+comment0.text=\n\ Kelas\ TeksStatus\ digunakan\ untuk\ menampilkan\ status\ permainan\ (Giliran\ X,\ X\ Menang,\ dll.)\n
+comment1.params=awalTeks
+comment1.target=TeksStatus(java.lang.String)
+comment1.text=\n\ Konstruktor\ untuk\ TeksStatus.\n\ @param\ awalTeks\ Teks\ status\ awal\n
+comment2.params=newTeks
+comment2.target=void\ setText(java.lang.String)
+comment2.text=\n\ Memperbarui\ teks\ status\ di\ layar.\n\ @param\ newTeks\ Teks\ status\ baru\n
+comment3.params=
+comment3.target=void\ gambarTeks()
+comment3.text=\n\ Membuat\ ulang\ gambar\ Actor\ berdasarkan\ teks\ status\ saat\ ini.\n
+comment4.params=
+comment4.target=void\ act()
+numComments=5

@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Sel
+comment0.text=\n\ Kelas\ Sel\ merepresentasikan\ satu\ kotak\ di\ papan\ Tic-Tac-Toe.\n\ Sel\ bertanggung\ jawab\ untuk\ mendeteksi\ klik\ mouse.\n
+comment1.params=x\ y\ papan
+comment1.target=Sel(int,\ int,\ Papan)
+comment1.text=\n\ Konstruktor\ untuk\ Sel.\n\ @param\ x\ Koordinat\ grid\ X\n\ @param\ y\ Koordinat\ grid\ Y\n\ @param\ papan\ Referensi\ ke\ World\ (Papan)\ induk\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\n\ Metode\ Act\ dipanggil\ berulang\ kali.\ Digunakan\ untuk\ mengecek\ klik.\n
+numComments=3
